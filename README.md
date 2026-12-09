@@ -46,11 +46,11 @@ Outside of work I build my own products, from an AI interview coach to a multi-t
 | [**Callback**](https://www.jordangrieve.com/work/callback) | Live spoken mock interviews, scored against the job advert you paste in | [jobinterview-prep.com](https://jobinterview-prep.com) |
 | [**Postbox**](https://www.jordangrieve.com/work/postbox) | Live multi-tenant SaaS with its first pilot client onboarded | [postbox.help](https://postbox.help) |
 | [**CoinPulse**](https://www.jordangrieve.com/work/coinpulse) | A live crypto market dashboard. Public, no login, built in five days | [coinpulse-cyan.vercel.app](https://coinpulse-cyan.vercel.app) |
-| [**WCAG Checker**](https://github.com/JordanGrieve/AAA-Probe) | Measures web pages against WCAG 2.2 A, AA and AAA in a real browser, and computes contrast fixes | [wcagchecker.dev](https://www.wcagchecker.dev) |
+| [**WCAG Checker**](https://www.jordangrieve.com/work/wcag-checker) | Measures web pages against WCAG 2.2 A, AA and AAA in a real browser, and computes contrast fixes | [wcagchecker.dev](https://www.wcagchecker.dev) |
 | [**DFYNE geo-routing**](https://www.jordangrieve.com/work/dfyne-cloudflare-migration) | Cloudflare edge routing that put shoppers on the right store | [dfyne.com](https://dfyne.com) (client site, external) |
 | [**DFYNE site performance**](https://www.jordangrieve.com/work/dfyne-mobile-performance) | US store LCP for real visitors: 1.61s → under a second | [dfyne.com](https://dfyne.com) (client site, external) |
 
-Project names link to the case study, or to the repo where there isn't one yet. Callback, Postbox, CoinPulse and WCAG Checker are my own products. DFYNE is a client: dfyne.com is their store, owned and run by them, so it may have changed since I did this work.
+Project names link to the case study. Callback, Postbox, CoinPulse and WCAG Checker are my own products. DFYNE is a client: dfyne.com is their store, owned and run by them, so it may have changed since I did this work.
 
 More case studies, with the numbers behind them, are at **[jordangrieve.com/work](https://www.jordangrieve.com/work)**.
 
